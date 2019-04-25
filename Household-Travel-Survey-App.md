@@ -16,7 +16,9 @@ The cross-tabulated summary produces 5 types of results:
 * and the sample count of responses.
 
 ### What does the app run on?
-RStudio's Shiny library. To run the app on your local machine, set up the following:
+RStudio's Shiny library. 
+
+For PSRC staff who want to run the app on your local machine, set up the following:
 1. Download and install the latest version of [R code](https://cran.r-project.org/)
 2. Download and install the [RStudio IDE (RStudio Desktop)](https://www.rstudio.com/products/rstudio/download/#download) 
 3. Install the following packages via the RStudio IDE console:
