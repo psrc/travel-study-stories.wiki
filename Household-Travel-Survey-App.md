@@ -21,7 +21,7 @@ RStudio's Shiny library. To run the app on your local machine, set up the follow
 2. Download and install the [RStudio IDE (RStudio Desktop)](https://www.rstudio.com/products/rstudio/download/#download) 
 3. Install the following packages via the RStudio IDE console:
 `install.packages(c("shiny", "shinythemes", "data.table", "tidyverse", "DT", "openxlsx"))`
-4. Copy the following files from J:\Projects\Surveys\HHTravel\Survey2017\Data\travel_crosstab\for_shiny_app
+4. Copy the following files from `J:\Projects\Surveys\HHTravel\Survey2017\Data\travel_crosstab\for_shiny_app` into the 'travel-study-stories/shiny' part of the repo
 * person.csv
 * trip.csv
 * variables.xlsx (our curated list, which includes their alias, subject category, and the data file that they are associated with)
