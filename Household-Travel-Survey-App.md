@@ -18,7 +18,7 @@ The cross-tabulated summary produces 5 types of results:
 ### What does the app run on?
 RStudio's Shiny library. 
 
-For PSRC staff who want to run the app on your local machine, set up the following:
+For PSRC staff who want to run the app on their local machine, set up the following:
 1. Download and install the latest version of [R code](https://cran.r-project.org/)
 2. Download and install the [RStudio IDE (RStudio Desktop)](https://www.rstudio.com/products/rstudio/download/#download) 
 3. Install the following packages via the RStudio IDE console:
@@ -29,5 +29,5 @@ For PSRC staff who want to run the app on your local machine, set up the followi
 * variables.xlsx (our curated list, which includes their alias, subject category, and the data file that they are associated with)
 * variables_values.xlsx (variables containing categorical values that should be displayed in a specific order that is not alphabetical)
 
-### I don't care about my local machine, what about loading/updating the app on our internal shiny server?
+### I'm an Author and/or Maintainer, how do I load/update the app on our internal shiny server?
 These details will be posted on the wiki page of our Microsoft Teams: Household Travel Survey, channel: Shiny app UI and data. See the admins for access to the Team.
