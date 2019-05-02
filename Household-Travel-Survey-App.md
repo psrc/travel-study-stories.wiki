@@ -24,7 +24,7 @@ The app is still in development and is not yet hosted on our internal shiny serv
 1. Download and install the latest version of [R code](https://cran.r-project.org/)
 2. Download and install the [RStudio IDE (RStudio Desktop)](https://www.rstudio.com/products/rstudio/download/#download) 
 3. Install the following packages via the RStudio IDE console:
-`install.packages(c("shiny", "shinythemes", "data.table", "tidyverse", "DT", "openxlsx", "plotly", "shinyjs"))`
+`install.packages(c("shiny", "shinythemes", "data.table", "tidyverse", "DT", "openxlsx", "plotly", "shinyjs", "htmltools"))`
 4. Copy the following files from `J:\Projects\Surveys\HHTravel\Survey2017\Data\travel_crosstab\for_shiny_app` into the `travel-study-stories/shiny` 'dev' branch part of the repo
 * person.csv
 * trip.csv
