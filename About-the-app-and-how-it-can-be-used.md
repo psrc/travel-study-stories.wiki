@@ -25,9 +25,10 @@ The two-way table tab allows the user to select two variables to create a crosst
 ## Example Data Uses
 Simple data tables from travel surveys can be powerfully illuminating on various topics.  PSRC has written data stories about older adults, autonomous vehicles, employer transportation benefits, home choices, and mode choices.
 The following are examples of simple data from the travel survey app that is valuable to planning:
-•	A large majority of workers (82%) reported having free parking at work.
-•	Older adults are in cars on about 85% of their trips.
-•	Households making less than $25,000 a year are three times as likely to use transit on each trip, and twice as likely to walk than households making $25,000-$100,000 a year.
+
+*	A large majority of workers (82%) reported having free parking at work.
+*	Older adults are in cars on about 85% of their trips.
+*	Households making less than $25,000 a year are three times as likely to use transit on each trip, and twice as likely to walk than households making $25,000-$100,000 a year.
 
 ## Next Steps with the Travel Survey Data Explorer App
 The travel survey data explorer app is in beta form and PSRC will continue to improve it over time.  Some of the improvements we hope to include are: handling of multiple years of data, continuous incorporation of feedback from planners, functionality for grouping and filtering data.  We greatly hope that other travel survey researchers will join with us to build this app over time.
