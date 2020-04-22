@@ -3,7 +3,7 @@
 
 1. Ensure you are logged into PSRC's network via VPN (or onsite).
 
-2. In your web browser, go to the following link: [http://dataweb:3838/testing-travel-study-stories/](http://dataweb:3838/testing-travel-study-stories|width=100)
+2. In your web browser, go to the following link: [http://dataweb:3838/testing-travel-study-stories/](http://dataweb:3838/testing-travel-study-stories)
 
 Insert picture
 ![Entering website address for app](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/webaddress.jpg [50%])
