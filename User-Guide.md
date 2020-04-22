@@ -1,6 +1,10 @@
 # Travel Survey Data Explorer User Guide
 ## Internal Testing Version
 
+1. Ensure you are logged into PSRC's network via VPN (or onsite).
+
+2. In your web browser, go to the following link: [http://dataweb:3838/testing-travel-study-stories/](http://dataweb:3838/testing-travel-study-stories/)
+
 
 
 # Background Information
