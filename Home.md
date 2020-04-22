@@ -2,6 +2,6 @@ Welcome to the travel-study-stories wiki!
 
 [[Household Travel Survey App]] 
 
-[[About the app and how it can be used]]
+[[User Guide]]
 
 [[Run app locally (elmer branch)]]
