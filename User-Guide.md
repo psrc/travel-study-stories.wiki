@@ -2,6 +2,7 @@
 ## Internal Testing Version
 
 1. Ensure you are logged into PSRC's network via VPN (or onsite).
+![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/webaddress.jpg)
 
 2. In your web browser, go to the following link:
 
