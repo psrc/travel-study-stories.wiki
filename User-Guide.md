@@ -6,7 +6,7 @@
 
 2. In your web browser, go to the following link
 
-[http://dataweb:3838/testing-travel-study-stories](internal testing app link)
+[http://dataweb:3838/testing-travel-study-stories/](internal testing app link)
 
 The result should look like this:
 
