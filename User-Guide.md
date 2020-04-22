@@ -6,9 +6,9 @@
 
 2. In your web browser, go to the following link
 
-[test app link](http://dataweb:3838/testing-travel-study-stories/)
+[http://dataweb:3838/testing-travel-study-stories/)](http://dataweb:3838/testing-travel-study-stories/)
 
-The result should look like this:
+The result of going to the link should look like this page in your browser:
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/webaddress.jpg)
 
