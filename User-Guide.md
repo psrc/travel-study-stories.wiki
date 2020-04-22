@@ -1,4 +1,7 @@
-# Travel Survey Data Explorer App: An open-source web tool for planners
+# Travel Survey Data Explorer User Guide
+
+
+# Background Information
 Travel surveys contain a wealth of rich information that could be used broadly across transportation and land use planning. However, travel survey data has been used mainly for travel model estimation without wider use in planning arenas. One reason many planners do not use survey data is that they lack the skills to weight data, merge tables, and understand margins of errors. 
 
 To make travel survey data accessible to a broader audience, the Puget Sound Regional Council (PSRC) data science team has developed an open-source web application called the Travel Survey Data Explorer. The travel survey data explorer is partially inspired by similar Census web applications that allow for the selection and creation of tables that query Census datasets .
