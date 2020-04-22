@@ -6,7 +6,7 @@
 
 2. In your web browser, go to the following link
 
-[http://dataweb:3838/testing-travel-study-stories](internal testing travel survey stories app link)
+[http://dataweb:3838/testing-travel-study-stories](http://dataweb:3838/testing-travel-study-stories)
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/webaddress.jpg)
 
