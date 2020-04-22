@@ -6,6 +6,7 @@
 2. In your web browser, go to the following link: [http://dataweb:3838/testing-travel-study-stories/](http://dataweb:3838/testing-travel-study-stories/)
 
 Insert picture
+![Entering website address for app](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/webaddress.jpg [50%])
 
 3. Along the top, tabs allow you to select whether you would like to select a summarizing a single data item, in the **One-way table tab**, or two data items together, **Two-way table tab**.  For example, you may wish to summarize trip travel modes - a one-way table- or trip travel modes by trip destination purpose - a two-way table.
 
