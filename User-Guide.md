@@ -5,6 +5,10 @@
 
 2. In your web browser, go to the following link: [http://dataweb:3838/testing-travel-study-stories/](http://dataweb:3838/testing-travel-study-stories/)
 
+Insert picture
+
+3. Along the top, you can select either
+
 
 
 # Background Information
