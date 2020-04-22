@@ -7,7 +7,7 @@
 
 Insert picture
 
-3. Along the top, you can select either
+3. Along the top, tabs allow you to select whether you would like to select a summarizing a single data item, in the One-way table tab, or two data items together, Two-way table table tab.
 
 
 
