@@ -15,10 +15,12 @@ The result of going to the link should look like this page in your browser:
 
 
 
-3. Along the top, tabs allow you to select whether you would like to select a summarizing a single data item, in the **One-way table tab**, or two data items together, **Two-way table tab**.  For example, you may wish to summarize trip travel modes - a one-way table- or trip travel modes by trip destination purpose - a two-way table.
+3. Along the top, tabs allow you to select whether you would like to select a summarizing a single data item, in the **One-way table tab**, or two data items together, **Two-way table tab**.  For example, you may wish to summarize trip travel modes - a one-way table- or trip travel modes by trip destination purpose - a two-way table. The figure below shows the location of the One-way or Two-way table selection.
+![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/one_two_way_table.jpg)
 
-Insert picture
+4. If the user selects a *One-way table*, then to obtain the summary table, they first select the category of the data variable, and then the variable itself.
 
+![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select_step_one.jpg)
 
 # Background Information
 Travel surveys contain a wealth of rich information that could be used broadly across transportation and land use planning. However, travel survey data has been used mainly for travel model estimation without wider use in planning arenas. One reason many planners do not use survey data is that they lack the skills to weight data, merge tables, and understand margins of errors. 
