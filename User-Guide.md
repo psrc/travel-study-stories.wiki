@@ -35,6 +35,13 @@ The result of going to the link should look like this page in your browser:
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select.jpg)
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_way_tab_create_crosstabs.jpg)
+
+![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select_visual.jpg)
+
+![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_options.jpg)
+![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_seattle.jpg
+
+
 # Background Information
 Travel surveys contain a wealth of rich information that could be used broadly across transportation and land use planning. However, travel survey data has been used mainly for travel model estimation without wider use in planning arenas. One reason many planners do not use survey data is that they lack the skills to weight data, merge tables, and understand margins of errors. 
 
