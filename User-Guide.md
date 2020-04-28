@@ -47,10 +47,10 @@ The result of going to the link should look like this page in your browser:
 4. The user can select either a data table or a visual chart.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select_visual.jpg)
 
-5.
+5. Different options for summarization can be selected from the radio buttons:
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_options.jpg)
 
-6.
+6. The households used for summarization can be selected with a filter button to select only Seattle households.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_seattle.jpg
 
 
