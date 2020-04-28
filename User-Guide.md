@@ -52,11 +52,11 @@ The result of going to the link should look like this page in your browser:
 
 6. The households used for summarization can be selected with a filter button to select only Seattle households.
 
-![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_seattle.jpg
+![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_seattle.jpg)
 
 7. Finally the data can be downloaded by selecting, the Download Data Button.
 
-![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_seattle_download.jpg
+![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_seattle_download.jpg)
 
 # Background Information
 Travel surveys contain a wealth of rich information that could be used broadly across transportation and land use planning. However, travel survey data has been used mainly for travel model estimation without wider use in planning arenas. One reason many planners do not use survey data is that they lack the skills to weight data, merge tables, and understand margins of errors. 
