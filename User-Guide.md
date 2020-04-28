@@ -38,7 +38,7 @@ The result of going to the link should look like this page in your browser:
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_way_tab_start.jpg)
 
-2.  then to obtain the summary table, they first select the category of both data variables, and then the two variables.
+2.  To obtain the summary table, the user can select the category of both data variables, and then the two variables. In this example, the user has selected
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select.jpg)
 Next the user presses the "Create Table" button to show the table in their web-browser.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_way_tab_create_crosstabs.jpg)
