@@ -44,7 +44,7 @@ The result of going to the link should look like this page in your browser:
 3. Next the user presses the "Create Table" button to show the table in their web-browser.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_way_tab_create_crosstabs.jpg)
 
-4. The user can select
+4. The user can select either a data table or a visual chart.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select_visual.jpg)
 
 5.
