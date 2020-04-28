@@ -40,12 +40,17 @@ The result of going to the link should look like this page in your browser:
 
 2.  To obtain the summary table, the user can select the category of both data variables, and then the two variables. In this example, the user has selected travel mode and travel distance.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select.jpg)
-Next the user presses the "Create Table" button to show the table in their web-browser.
+
+3. Next the user presses the "Create Table" button to show the table in their web-browser.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_way_tab_create_crosstabs.jpg)
 
+4. The user can select
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select_visual.jpg)
 
+5.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_options.jpg)
+
+6.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/twoway_seattle.jpg
 
 
