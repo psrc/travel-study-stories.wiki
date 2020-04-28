@@ -18,24 +18,29 @@ The result of going to the link should look like this page in your browser:
 3. Along the top, tabs allow you to select whether you would like to select a summarizing a single data item, in the **One-way table tab**, or two data items together, **Two-way table tab**.  For example, you may wish to summarize trip travel modes - a one-way table- or trip travel modes by trip destination purpose - a two-way table. The figure below shows the location of the One-way or Two-way table selection.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/one_two_way_table.jpg)
 
-4. If the user selects a *One-way table*, then to obtain the summary table, they first select the category of the data variable, and then the variable itself.
+## One-way table creation
+1. If the user selects a *One-way table*, then to obtain the summary table, they first select the category of the data variable, and then the variable itself.
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select_step_one.jpg)
 
-5. Next the user presses the "Create Table" button to show the table in their web-browser.
+2. Next the user presses the "Create Table" button to show the table in their web-browser.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select.jpg)
 
-6. The user can filter to only show households who live in the City of Seattle.
+3. The user can filter to only show households who live in the City of Seattle.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select_seattle.jpg)
 
+4. The data can be downloaded to an Excel file by pressing the download data button.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select_download.jpg)
 
-![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select_download.jpg)
+## Two-way Table Creation
+
+1. If the user selects a *two-way table*, the following screen will be created.
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_way_tab_start.jpg)
 
+2.  then to obtain the summary table, they first select the category of both data variables, and then the two variables.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select.jpg)
-
+Next the user presses the "Create Table" button to show the table in their web-browser.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_way_tab_create_crosstabs.jpg)
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/two_select_visual.jpg)
