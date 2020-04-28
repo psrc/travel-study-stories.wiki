@@ -22,8 +22,10 @@ The result of going to the link should look like this page in your browser:
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select_step_one.jpg)
 
+5. Next the user presses the "Create Table" button to show the table in their web-browser.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select.jpg)
 
+6. The user can filter to only show households who live in the City of Seattle.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select_seattle.jpg)
 
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/single_item_select_download.jpg)
