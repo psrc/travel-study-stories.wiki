@@ -1,7 +1,7 @@
 # Travel Survey Data Explorer User Guide
 
 
-1. Ensure you are logged into PSRC's network via VPN (or onsite).
+1. Open a web browser.
 
 
 2. In your web browser, go to the following link:
