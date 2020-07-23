@@ -1,14 +1,12 @@
 # Travel Survey Data Explorer User Guide
 
+## Getting Started
 
-1. Open a web browser.
-
-
-2. In your web browser, go to the following link:
+1. In your web browser, go to the following link:
 
 [http://dataexplorer.psrc.org/household-travel-survey/](http://dataexplorer.psrc.org/household-travel-survey/)
 
-3. Along the top, tabs allow you to select whether you would like to select a summarizing a single data item, in the **One-way table tab**, or two data items together, **Two-way table tab**.  For example, you may wish to summarize trip travel modes - a one-way table- or trip travel modes by trip destination purpose - a two-way table. The figure below shows the location of the One-way or Two-way table selection.
+2. Along the top, tabs allow you to select whether you would like to select a summarizing a single data item, in the **One-way table tab**, or two data items together, **Two-way table tab**.  For example, you may wish to summarize trip travel modes - a one-way table- or trip travel modes by trip destination purpose - a two-way table. The figure below shows the location of the One-way or Two-way table selection.
 ![](https://github.com/psrc/travel-study-stories/blob/elmer/user_guide/one_two_way_table.jpg)
 
 ## One-way table creation
