@@ -1,9 +1,8 @@
 The Household Travel Survey App is a web application for exploring and visualizing summarized data related to travel behavior, and household and respondent characteristics.  
 
-The app is currently in development (beta).
 
 ### What time period does the data cover?
-Currently only 2017
+The app includes data from the 2017 and 2019 household travel surveys, in a combined way.
 
 ### What can you see in the app?
 The app contains two tools, one that generates a 'Simple Table' and another called the 'Crosstab Generator'. The later allows users to select two variables that exist in the data to produce a cross-tabulated summary. 
