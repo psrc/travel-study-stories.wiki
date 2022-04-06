@@ -54,7 +54,7 @@ Travel surveys contain a wealth of rich information that could be used broadly a
 
 To make travel survey data accessible to a broader audience, the Puget Sound Regional Council (PSRC) data science team has developed an open-source web application called the Travel Survey Data Explorer. The travel survey data explorer is partially inspired by similar Census web applications that allow for the selection and creation of tables that query Census datasets .
 
-The Travel Survey Data Explorer can be found at http://dataviz.psrc.org/travel-study-stories/. The app is open source, and its code is on Github at: https://github.com/psrc/travel-study-stories
+The Travel Survey Data Explorer can be found at [http://dataexplorer.psrc.org/household-travel-survey/](http://dataexplorer.psrc.org/household-travel-survey/). The app is open source, and its code is on Github at: [https://github.com/psrc/travel-study-stories](https://github.com/psrc/travel-study-stories)
 
 The app reveals underlying relationships between variables about people and travel. PSRC has created a series of data stories that explore such topics as mode choices, autonomous vehicles, and older people’s travel .  These types of stories can be created by any data savvy planner by using the travel data explorer app. We also hope to expand the app to allow for multiple years of data so that it is easy to analyze travel trends over time.
 
